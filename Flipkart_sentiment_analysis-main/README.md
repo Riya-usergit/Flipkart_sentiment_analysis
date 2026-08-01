@@ -40,7 +40,7 @@ Test Accuracy: ~90%
 ##  How to Run
 
 ```bash
-git clone <https://github.com/ridham1404/Flipkart_sentiment_analysis.git>
+git clone <https://github.com/Riya-usergit/Flipkart_sentiment_analysis>
 cd Flipkart_sentiment_analysis
 pip install -r requirements.txt
 python app.py
